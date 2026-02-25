@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Model weights (large binaries — store with Git LFS if needed)
+*.pth
+*.pkl
+*.h5
+*.onnx
+
+# Ray / RLlib checkpoints and logs (generated at runtime)
+rl/checkpoints/
+rl/eval_results/
+
+# Data / output (generated at runtime)
+data/formations.npy
+output/
+
+# OS
+.DS_Store
+Thumbs.db

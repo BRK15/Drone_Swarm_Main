@@ -1,0 +1,29 @@
+# RL stack dependencies for Drone Swarm AI
+# Install with: pip install -r requirements_rl.txt
+#
+# NOTE: Base project deps (torch, torchvision, numpy, scipy, matplotlib,
+#       opencv-python, pandas, timm) must already be installed.
+#       See README.md → Installation for the base install command.
+
+# ---------------------------------------------------------------------------
+# Core RL framework
+# ---------------------------------------------------------------------------
+ray[rllib]>=2.9.0          # MAPPO via PPO multi-agent
+gymnasium>=0.29.0          # standard env API
+
+# ---------------------------------------------------------------------------
+# Fast spatial computation (already in base deps via scipy, listed explicitly)
+# ---------------------------------------------------------------------------
+scipy>=1.11.0              # cKDTree for O(N log N) neighbour search
+
+# ---------------------------------------------------------------------------
+# Optional — experiment tracking (recommended)
+# ---------------------------------------------------------------------------
+tensorboard>=2.14.0        # RLlib writes TB logs by default
+pandas>=2.0.0              # metrics CSV export
+
+# ---------------------------------------------------------------------------
+# Optional — for spacing-optimizer baseline in evaluate.py
+# ---------------------------------------------------------------------------
+scikit-learn>=1.3.0        # joblib model load for connectivity_model.pkl
+joblib>=1.3.0
