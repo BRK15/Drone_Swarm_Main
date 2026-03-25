@@ -183,7 +183,7 @@ Drone_Swarm/
 
 ### **1. Clone Repository**
 ```bash
-git clone https://github.com/Hardhik-Poosa/Drone_Swarm.git
+git clone https://github.com/BRK15/Drone_Swarm.git
 cd Drone_Swarm
 ```
 
@@ -602,21 +602,6 @@ Potential directions for further development:
 
 ---
 
-## 📝 Citation
-
-If you use this project in research, please cite:
-
-```bibtex
-@software{poosa2024droneswarm,
-  author = {Poosa, Hardhik},
-  title = {Drone Swarm AI: 2D to 3D Intelligent Formation System},
-  year = {2024},
-  url = {https://github.com/Hardhik-Poosa/Drone_Swarm}
-}
-```
-
----
-
 ## 📄 License
 
 This project is provided for educational and research purposes.
@@ -625,12 +610,9 @@ This project is provided for educational and research purposes.
 
 ## 👨‍💻 Author & Contact
 
-**Hardhik Poosa**  
+**B Revanth Kumar**  
 B.Tech Computer Science & Engineering  
 AI & Swarm Intelligence Research Enthusiast
-
-📧 GitHub: [github.com/Hardhik-Poosa](https://github.com/Hardhik-Poosa)  
-🔗 Project: [Drone Swarm AI Repository](https://github.com/Hardhik-Poosa/Drone_Swarm)
 
 ---
 
